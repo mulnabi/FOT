@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>학습 데이터 생성</title>
+  
+</head>
+<body>
+  <label>
+    영상파일 : 
+    <input type="file"id="videoInput" accept="video/*">
+  </label>
+  <br>
+  <canvas id="view" style="height:500px;margin:8px;"></canvas>
+  <div id="pointer" style="position: fixed;width:4px;height:4px;border-radius:100%;background:#000;border:1px solid #fff;pointer-events: none;transform: translate(-50%,-50%);"></div>
+  <p id="posDisplay"></p>
+  <span>
+    <button id="prev">이전</button>
+    <span id="indexDisplay"></span>
+    <button id="next">다음</button>
+  </span>
+  <br>
+  <button id="save">저장</button>
+  <script src="fileload.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
